@@ -1,0 +1,27 @@
+{
+  "allowed_exec_prefixes": [
+    "/bin/",
+    "/sbin/",
+    "/usr/bin/",
+    "/usr/sbin/",
+    "/usr/lib/",
+    "/usr/local/bin/",
+    "/usr/local/sbin/"
+  ],
+  "sensitive_write_paths": [
+    "/etc/ld.so.preload",
+    "/etc/passwd",
+    "/etc/shadow",
+    "/etc/sudoers",
+    "/boot/",
+    "/lib/modules/",
+    "/usr/lib/modules/",
+    "/etc/modules-load.d/",
+    "/proc/kallsyms",
+    "/proc/sys/kernel/"
+  ],
+  "suspicious_ports": [4444, 5555, 1337, 31337, 9001],
+  "service_parents": ["nginx", "apache2", "httpd", "postgres", "mysqld", "redis-server", "cron", "systemd"],
+  "shell_paths": ["/bin/sh", "/bin/bash", "/usr/bin/bash", "/usr/bin/zsh", "/bin/zsh", "/usr/bin/dash"],
+  "temp_exec_prefixes": ["/tmp/", "/var/tmp/", "/dev/shm/", "/run/user/"]
+}

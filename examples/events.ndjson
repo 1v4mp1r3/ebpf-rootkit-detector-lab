@@ -1,0 +1,7 @@
+{"ts":"2026-06-24T09:15:00Z","type":"exec","pid":412,"ppid":1,"uid":0,"comm":"systemd","path":"/usr/lib/systemd/systemd","procfs_visible":true}
+{"ts":"2026-06-24T09:15:08Z","type":"exec","pid":920,"ppid":412,"uid":33,"comm":"nginx","parent_comm":"systemd","path":"/usr/sbin/nginx","container":"web","procfs_visible":true}
+{"ts":"2026-06-24T09:16:02Z","type":"exec","pid":1555,"ppid":920,"uid":33,"comm":"bash","parent_comm":"nginx","path":"/bin/bash","container":"web","procfs_visible":true}
+{"ts":"2026-06-24T09:16:06Z","type":"open","pid":1555,"ppid":920,"uid":33,"comm":"bash","path":"/etc/ld.so.preload","flags":"O_WRONLY|O_CREAT","container":"web"}
+{"ts":"2026-06-24T09:16:10Z","type":"connect","pid":1555,"ppid":920,"uid":33,"comm":"bash","path":"/bin/bash","dst_ip":"203.0.113.10","dst_port":4444,"protocol":"tcp","container":"web"}
+{"ts":"2026-06-24T09:16:18Z","type":"exec","pid":1777,"ppid":1,"uid":0,"comm":"kworker","parent_comm":"systemd","path":"/tmp/.cache/.kworker","procfs_visible":false}
+

@@ -1,0 +1,9 @@
+bin/
+dist/
+coverage.out
+*.test
+report.json
+report.html
+report.txt
+/rootwatch
+/rootwatch.exe
